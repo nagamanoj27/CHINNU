@@ -1,0 +1,20 @@
+let arr = [10,20,30,40,50,60];
+console.log(arr.length);
+arr.push("50");
+console.log(arr);
+arr.pop();
+console.log(arr);
+arr.unshift("40");
+console.log(arr);
+arr.shift();
+console.log(arr);
+console.log(arr.indexOf("40"));
+console.log(arr.includes("80"));
+console.log(arr.join(", "));
+console.log(arr.reverse());
+console.log(arr.sort());
+let newArr = arr.slice(0, 2);
+console.log(newArr);
+arr.splice(1, 1, "Kiwi");
+console.log(arr);
+
